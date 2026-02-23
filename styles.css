@@ -1,0 +1,112 @@
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #0b1630;
+  color: #ffffff;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 0;
+}
+
+.topbar {
+  background: #0b1630;
+  padding: 20px 0;
+  border-bottom: 1px solid #1c2a4a;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.topbar span {
+  display: block;
+  font-size: 14px;
+  color: #d90429;
+}
+
+.cta {
+  margin-top: 10px;
+}
+
+.btn {
+  padding: 10px 20px;
+  text-decoration: none;
+  margin-right: 10px;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+.btn-primary {
+  background: #d90429;
+  color: white;
+}
+
+.btn-ghost {
+  border: 1px solid white;
+  color: white;
+}
+
+.hero {
+  position: relative;
+  height: 80vh;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(11,22,48,0.7);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  top: 40%;
+  transform: translateY(-50%);
+}
+
+.services .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #13224a;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.reviews .review {
+  background: #13224a;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-left: 4px solid #d90429;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #081024;
+}
